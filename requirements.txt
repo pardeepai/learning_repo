@@ -1,0 +1,61 @@
+# ==============================
+# LangChain & Agent Framework
+# ==============================
+langchain                # Core framework for building LLM applications
+langchain-core           # Core base classes and abstraction interfaces
+langchain-community      # Community-contributed integrations and tools
+langchain-text-splitters # Utilities for chunking text for RAG pipelines
+langgraph                # Framework for building stateful, multi-actor LLM workflows
+
+# ==============================
+# LLM & Model Integrations
+# ==============================
+langchain-ollama         # LangChain integration for local models via Ollama
+ollama                   # Python client for Ollama local LLM runtime
+langchain-openai         # LangChain integration for OpenAI models
+openai                   # Official OpenAI API client library
+langchain-google-genai   # LangChain integration for Google Gemini models
+google-genai             # Official Google GenAI SDK
+
+# ==============================
+# Vector Search & Embeddings
+# ==============================
+faiss-cpu>=1.7.4         # Dense vector indexing and fast similarity search on CPU
+sentence-transformers>=2.2.2  # Embeddings models for RAG and semantic search
+torch>=2.0.0             # Deep learning backend required by sentence-transformers
+
+# ==============================
+# Sparse / Keyword Search
+# ==============================
+bm25s>=0.1.6             # High-performance BM25 sparse keyword search implementation
+PyStemmer>=2.2.0         # Fast C-based stemming library used by BM25 text normalization
+
+# ==============================
+# Data Processing & Parsing
+# ==============================
+pandas>=2.0.0            # Data manipulation and tabular chunk management
+pyarrow>=12.0.0          # High-performance engine for pandas Parquet file support
+pypdf>=3.10.0            # PDF extraction utility for processing documents
+numpy>=1.24.0            # Numerical processing and array manipulation
+pydantic                 # Data validation and structured LLM outputs
+
+# ==============================
+# API & HTTP Services
+# ==============================
+fastapi                  # Web framework for building high-performance REST APIs
+uvicorn                  # ASGI server implementation to run FastAPI applications
+requests                 # Synchronous HTTP client
+httpx                    # Asynchronous HTTP client for async API calls
+
+# ==============================
+# Environment & Configuration
+# ==============================
+python-dotenv            # Loads API keys and configurations from .env files
+
+# ==============================
+# Development & Testing
+# ==============================
+pytest                   # Testing framework for Python code
+jupyter                  # Notebook environment for interactive exploration
+ipykernel                # Jupyter kernel engine for Python
+pur>=7.0.0               # Command-line utility to upgrade requirements versions
